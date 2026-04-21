@@ -24,7 +24,7 @@ export default defineConfig({
             type:'image/png'
           },
           {
-            src:'/icons/vidoraLogo01.png',
+            src:'/icons/vidoraIcon01.png',
             sizes: '512x512',
             type:'image/png'
           }
