@@ -10,6 +10,7 @@ import LoginIcon from "@mui/icons-material/Login";
 import PersonAddIcon from "@mui/icons-material/PersonAdd";
 import Navbar from "../components/Navbar";
 import NavMenu from "../components/NavMenu";
+import InstallButton from "../components/InstallButton";
 
 function LandingPage() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -125,6 +126,7 @@ function LandingPage() {
                 Get Started — it&apos;s free
                 <ArrowRight size={15} />
               </Link>
+              <InstallButton/>
             </div>
           </div>
 
