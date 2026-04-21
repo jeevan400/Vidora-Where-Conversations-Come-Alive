@@ -19,7 +19,7 @@ export default defineConfig({
         id:'/',
         icons:[
           {
-            src:'/icons/vidoraIcon.png',
+            src:'/icons/vidora.png',
             sizes: '192x192',
             type:'image/png'
           },
