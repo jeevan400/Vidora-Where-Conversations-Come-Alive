@@ -59,7 +59,6 @@ function History() {
 
       {meetings.map((meet) => {
         return (
-          <>
             <div
               key={meet._id}
               className="flex justify-center items-center bg-gray-100 px-4 pb-4"
@@ -122,7 +121,6 @@ function History() {
                 </div>
               </div>
             </div>
-          </>
         );
       })}
     </div>

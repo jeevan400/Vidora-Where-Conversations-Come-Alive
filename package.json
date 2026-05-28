@@ -14,7 +14,7 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.8",
     "@mui/material": "^7.3.8",
-    "axios": "^1.13.6",
+    "axios": "^1.16.1",
     "http-status": "^2.1.0",
     "lucide-react": "^0.577.0",
     "nanoid": "^5.1.7",
